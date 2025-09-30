@@ -1,0 +1,74 @@
+/* styles.css */
+.flat-button {
+    -fx-background-color: transparent;
+    -fx-border-color: grey;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-min-width: 35px;
+    -fx-min-height: 35px;
+}
+.discover{
+    -fx-background-color: lightgray;
+    -fx-border-width: 0;
+
+}
+.flat-button:hover {
+    -fx-background-color: lightgray;
+}
+
+.flat-button:pressed {
+    -fx-background-color: gray;
+}
+
+.no-border {
+    -fx-border-width: 0;
+}
+
+.chrono {
+    -fx-alignment: center;
+    -fx-padding: 120px 0 0 0px;
+    -fx-text-fill: red; /* Couleur du texte */
+    -fx-font-size: 30px; /* Taille de la police */
+}
+.txt {
+    -fx-alignment: center;
+    -fx-padding: 20px 0 0 0px;
+    -fx-font-size: 20px; /* Taille de la police */
+}
+
+
+
+.choose {
+    -fx-alignment: center;
+}
+
+.num1, num2{
+      -fx-text-fill: black; /* Couleur du texte */
+  }
+
+.num3, num4{
+      -fx-text-fill: #c7b456; /* Couleur du texte */
+  }
+.num5, num6{
+      -fx-text-fill: #b15310; /* Couleur du texte */
+  }
+.num7{
+      -fx-text-fill: #9c0633; /* Couleur du texte */
+  }
+
+.num8{
+    -fx-text-field: #680404;
+}
+
+.bomb{
+    -fx-background-image: url('Bombe.png');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-text-fill: transparent;
+}
+
+.marked{
+    -fx-background-image: url('flag.png');
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
